@@ -1,6 +1,6 @@
 cask "note-plus-plus" do
-  version "1.3.0"
-  sha256 "fa99fadd796df115a545277ae9dabfcd644763f745dab9a79afd6a2eec8b7eea"
+  version "1.3.1"
+  sha256 "11fdeda06dd8d52558a9e1ca118761b0cc44e31e4a99a612704cc67f46f0a3a7"
 
   url "https://github.com/tavellahh/note-plus-plus/releases/download/v#{version}/Note%2B%2B-#{version}-macOS-universal.zip"
   name "Note++"
